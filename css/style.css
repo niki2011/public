@@ -1,0 +1,214 @@
+    /** RESET **/
+    * {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        outline: 0;
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        height: 100%;
+        background: grey;
+    }
+
+    .holder {
+        outline: 1px solid red;
+        /* background: red; */
+        width: 240px;
+        height: 20px;
+        position: relative;
+
+    }
+
+
+
+    .bottom_holder {
+        outline: 1px solid yellow;
+
+    }
+
+
+
+    .float_divs {
+        position: relative;
+        float: left;
+        height: 20px;
+    }
+
+    .holder>div:nth-child(1) {
+        /* outline: 1px solid yellow; */
+        border-right: 1px solid;
+        width: 70px;
+        background: black;
+        text-align: center;
+        font-weight: 500;
+    }
+
+    .holder>div:nth-child(2) {
+        /* background: rgb(68, 6, 182); */
+        background: #000;
+        width: 100px;
+    }
+
+    .holder>div:nth-child(3) {
+        outline: 1px solid brown;
+        background: #000;
+        width: 70px;
+        color: #c3a03f;
+    }
+
+
+    .holder>div:nth-child(2)>div {
+        height: 20px;
+
+    }
+
+
+    @-webkit-keyframes fadeinout {
+
+        0%,
+        100% {
+            opacity: 0;
+            background: '';
+        }
+
+        50% {
+            opacity: 0.5;
+        }
+    }
+
+    @keyframes fadeinout {
+
+        0%,
+        100% {
+            opacity: 0;
+            background: '';
+        }
+
+        50% {
+            opacity: 0.5;
+        }
+    }
+
+    /** THUMBNAILS **/
+
+    .result {
+
+        background: #000;
+
+
+    }
+
+    .holder_results {
+        position: relative;
+        float: left;
+        height: 130px;
+        width: 120px;
+        font-size: x-large;
+        text-align: center;
+        line-height: 125px;
+
+    }
+
+    .holder_results:nth-child(2) {
+        border-left: 1px solid purple;
+    }
+
+    .thumbnails {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+
+
+    .thumbnails a div {
+        flex-grow: 1;
+        /* height: 50px;
+        width: 100px; */
+        /* background: red; */
+        /* position: inherit; */
+        position: relative;
+        opacity: 1;
+        /* z-index: 10; */
+
+
+    }
+
+    .diffs {
+        width: 170px !important;
+    }
+
+    .anim {
+        background: red;
+        /* opacity:1; */
+        /* transition: opacity 0.5s ease-in-out; */
+
+        animation: fadeinout 1s linear forwards;
+
+    }
+
+    .diff_divs {
+        margin-left: 5px;
+        position: relative;
+        float: left;
+        width: 5px;
+    }
+
+    .thumbnails a:focus {
+        outline: 6px solid rgb(3, 10, 148)
+    }
+
+    .thumbnails a {
+        /* flex-grow: 1; */
+        height: 170px;
+        width: 240px;
+        /* background:red; */
+        /* position:absolute; */
+
+        /* opacity: 0.6; */
+
+        /* z-index: 10; */
+        margin: 2px;
+        border-radius: 2px;
+        overflow: hidden;
+    }
+
+    .thumbnails canvas {
+        /* min-width: 100%; */
+        /* z-index: -10; */
+        height: 130px;
+        width: 240px;
+        object-fit: contain;
+        transition: transform .3s;
+    }
+
+    .thumbnails a:hover canvas {
+        transform: scale(1.05);
+    }
+
+
+
+    /* Tooltip text */
+    .thumbnails a .tooltiptext {
+        /* visibility: hidden; */
+        width: 60;
+        z-index: 20;
+        /* background-color: black; */
+        color: #fffca3;
+        font-size: 10px;
+        ;
+        text-align: center;
+        padding: 5px 0;
+        border-radius: 6px;
+
+        /* Position the tooltip text - see examples below! */
+        position: absolute;
+    }
+
+    /* Show the tooltip text when you mouse over the tooltip container */
+    .thumbnails a:hover .tooltiptext {
+        visibility: visible;
+        color: #f10000;
+    }
